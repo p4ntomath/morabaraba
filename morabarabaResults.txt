@@ -1,0 +1,136 @@
+4
+Alg 1 00-S2,i7
+Alg 2 00-S1,i7
+Alg 1 00-S0,i5
+Alg 2 00-S0,i4
+Alg 1 00-S1,i4
+Alg 2 00-S2,i1
+Alg 1 00-S1,i5
+Alg 2 00-S1,i2
+Alg 1 S1,i5-S2,i5
+Alg 2 S1,i7-S0,i7
+Alg 1 S1,i4-S2,i4
+Alg 2 S2,i1-S2,i2
+Alg 1 S2,i5-S2,i6
+Alg 2 S1,i2-S1,i1
+Alg 1 S2,i4-S2,i5
+Alg 2 S0,i4-S0,i3
+Alg 1 S2,i5-S1,i5
+Alg 2 S2,i2-S2,i1
+Alg 1 S2,i7-S2,i0
+Alg 2 S2,i1-S2,i2
+Alg 1 S2,i6-S2,i5 (mill = S0i5, S1i5, S2i5) Alg 2 losses cow (S0,i3) | 3 left
+Alg 2 S1,i1-S0,i1
+Alg 1 S1,i5-S1,i4
+Alg 2 S2,i2-S2,i1
+Alg 1 S2,i5-S1,i5
+Alg 2 S2,i1-S1,i1
+Alg 1 S1,i4-S2,i4
+Alg 2 S1,i1-S1,i2
+Alg 1 S1,i5-S1,i4
+Alg 2 S1,i2-S2,i2
+Alg 1 S2,i0-S2,i7
+its a draw
+
+6
+Alg 1 00-S2,i0
+Alg 2 00-S1,i5
+Alg 1 00-S1,i0
+Alg 2 00-S0,i0
+Alg 1 00-S0,i3
+Alg 2 00-S0,i4
+Alg 1 00-S0,i5
+Alg 2 00-S1,i7
+Alg 1 00-S1,i3
+Alg 2 00-S1,i4
+Alg 1 00-S2,i5
+Alg 2 00-S1,i6 (mill = S1i4, S1i5, S1i6) Alg 1 losses cow (S0,i3) | 5 left
+Alg 1 S1,i3-S2,i3
+Alg 2 S1,i6-S2,i6
+Alg 1 S2,i5-S2,i4
+Alg 2 S1,i7-S1,i6 (mill = S1i4, S1i5, S1i6) Alg 1 losses cow (S0,i5) | 4 left
+Alg 1 S2,i3-S2,i2
+Alg 2 S1,i6-S0,i6
+Alg 1 S2,i4-S2,i5
+Alg 2 S0,i6-S1,i6 (mill = S1i4, S1i5, S1i6) Alg 1 losses cow (S1,i0) | 3 left
+Alg 1 S2,i2-S2,i1
+Alg 2 S0,i4-S0,i3
+Alg 1 S2,i0-S1,i0
+Alg 2 S0,i3-S0,i4
+Alg 1 S1,i0-S1,i1
+Alg 2 S0,i4-S0,i3
+Alg 1 S2,i5-S2,i4
+Alg 2 S1,i4-S0,i4
+Alg 1 S1,i1-S0,i1
+Alg 2 S0,i4-S1,i4 (mill = S1i4, S1i5, S1i6) Alg 1 losses cow (S0,i1) | 2 left
+Alg 2 wins
+
+9
+Alg 1 00-S1,i3
+Alg 2 00-S1,i0
+Alg 1 00-S2,i6
+Alg 2 00-S1,i1
+Alg 1 00-S0,i4
+Alg 2 00-S1,i2 (mill = S1i0, S1i1, S1i2) Alg 1 losses cow (S0,i4) | 2 left
+Alg 1 00-S1,i5
+Alg 2 00-S2,i4
+Alg 1 00-S2,i0
+Alg 2 00-S2,i3
+Alg 1 00-S0,i6
+Alg 2 00-S2,i2 (mill = S2i2, S2i3, S2i4) Alg 1 losses cow (S0,i6) | 4 left
+Alg 1 00-S0,i7
+Alg 2 00-S0,i2 (mill = S0i2, S1i2, S2i2) Alg 1 losses cow (S0,i7) | 4 left
+Alg 1 00-S0,i5
+Alg 2 00-S2,i7
+Alg 1 00-S1,i7
+Alg 2 00-S0,i6
+Alg 1 S1,i5-S1,i4
+Alg 2 S2,i2-S2,i1
+Alg 1 S1,i4-S0,i4
+Alg 2 S0,i2-S0,i1 (mill = S0i1, S1i1, S2i1) Alg 1 losses cow (S0,i4) | 5 left
+Alg 1 S0,i5-S1,i5
+Alg 2 S1,i2-S2,i2 (mill = S2i2, S2i3, S2i4) Alg 1 losses cow (S1,i3) | 4 left
+Alg 1 S1,i5-S1,i4
+Alg 2 S2,i2-S1,i2 (mill = S1i0, S1i1, S1i2) Alg 1 losses cow (S1,i4) | 3 left
+Alg 1 S1,i7-S0,i7
+Alg 2 S1,i2-S2,i2 (mill = S2i2, S2i3, S2i4) Alg 1 losses cow (S0,i7) | 2 left
+Alg 2 wins
+
+12
+Alg 1 00-S0,i2
+Alg 2 00-S1,i4
+Alg 1 00-S0,i5
+Alg 2 00-S1,i3
+Alg 1 00-S1,i5
+Alg 2 00-S1,i2 (mill = S1i2, S1i3, S1i4) Alg 1 losses cow (S0,i2) | 2 left
+Alg 1 00-S0,i3
+Alg 2 00-S0,i7
+Alg 1 00-S2,i4
+Alg 2 00-S2,i6
+Alg 1 00-S0,i4
+Alg 2 00-S2,i2
+Alg 1 00-S0,i2 (mill = S0i2, S0i3, S0i4) Alg 2 losses cow (S0,i7) | 5 left
+Alg 2 00-S1,i7
+Alg 1 00-S1,i6
+Alg 2 00-S0,i0
+Alg 1 00-S2,i3
+Alg 2 00-S0,i6
+Alg 1 00-S2,i1
+Alg 2 00-S0,i7 (mill = S0i6, S0i7, S0i0) Alg 1 losses cow (S0,i5) | 8 left
+Alg 1 00-S1,i1
+Alg 2 00-S2,i7 (mill = S0i7, S1i7, S2i7) Alg 1 losses cow (S1,i1) | 8 left
+Alg 1 00-S1,i1
+Alg 2 00-S2,i0 (mill = S2i6, S2i7, S2i0) Alg 1 losses cow (S1,i1) | 8 left
+Alg 1 S0,i2-S0,i1
+Alg 2 S1,i7-S1,i0 (mill = S0i0, S1i0, S2i0) Alg 1 losses cow (S0,i1) | 7 left
+Alg 1 S2,i4-S2,i5
+Alg 2 S1,i0-S1,i7 (mill = S0i7, S1i7, S2i7) Alg 1 losses cow (S0,i3) | 6 left
+Alg 1 S1,i5-S0,i5
+Alg 2 S1,i7-S1,i0 (mill = S0i0, S1i0, S2i0) Alg 1 losses cow (S0,i4) | 5 left
+Alg 1 S2,i1-S1,i1
+Alg 2 S1,i0-S1,i7 (mill = S0i7, S1i7, S2i7) Alg 1 losses cow (S0,i5) | 4 left
+Alg 1 S2,i5-S2,i4
+Alg 2 S1,i7-S1,i0 (mill = S0i0, S1i0, S2i0) Alg 1 losses cow (S1,i1) | 3 left
+Alg 1 S1,i6-S1,i5
+Alg 2 S1,i0-S1,i7 (mill = S0i7, S1i7, S2i7) Alg 1 losses cow (S1,i5) | 2 left
+Alg 2 wins
